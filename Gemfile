@@ -16,7 +16,7 @@ gem "thruster", require: false
 gem "sqlite3", ">= 2.1"
 
 # Background Processing
-gem 'sidekiq', '~> 7.3'
+gem 'sidekiq', '~> 8.0'
 
 # Tools
 gem "pagy", "~> 9.3"
