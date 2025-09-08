@@ -31,7 +31,7 @@ end
 
 group :test do
 	gem "rspec-rails", "~> 7.1.0"
-	gem "factory_bot_rails", "~> 6.4.4"
+	gem "factory_bot_rails", "~> 6.5.1"
 	gem "ffaker", "~> 2.23.0"
 	gem "database_cleaner-active_record", "~> 2.2.0"
 	gem "shoulda-matchers", "~> 6.4"
